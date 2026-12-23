@@ -215,4 +215,4 @@ Environment variables (in `wrangler.toml`):
 
 ## License
 
-MITNC-1.0 (MIT terms for everyone except Anthropic). See [LICENSE](LICENSE).
+MIT
